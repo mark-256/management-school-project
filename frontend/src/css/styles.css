@@ -1,18 +1,111 @@
-*{ box-sizing: border-box; }
-body { font-family: Arial, Helvetica, sans-serif; margin:0; background:#f4f6f8; color:#222; }
-.header { background:#fff; border-bottom:1px solid #e6e9ee; padding:12px 20px; }
-.container { max-width:1000px; margin:20px auto; padding:0 16px; }
-.nav a { margin-right:12px; color:#333; text-decoration:none; }
-.card { background:#fff; padding:16px; border-radius:6px; box-shadow:0 1px 3px rgba(20,20,30,0.04); margin-bottom:16px; }
-.h1 { font-size:20px; margin:0 0 12px 0; }
-.form-row { margin-bottom:10px; }
-input[type=text], input[type=password], select { width:100%; padding:8px; border:1px solid #ddd; border-radius:4px; }
-button { padding:8px 12px; border-radius:4px; border:none; cursor:pointer; background:#1976d2; color:#fff; }
-.small { font-size:0.9rem; color:#666; }
-.table { width:100%; border-collapse:collapse; }
-.table th, .table td { padding:8px; border-bottom:1px solid #eee; text-align:left; }
-.actions button { margin-right:6px; background:#1976d2; }
-.btn-danger { background:#d32f2f; }
-.modal-backdrop { position:fixed; inset:0; background:rgba(0,0,0,0.35); display:flex; align-items:center; justify-content:center; }
-.modal { background:#fff; padding:16px; border-radius:6px; width:100%; max-width:520px; }
-.small-muted { color:#888; font-size:0.9rem; }
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e6e9ee;
+  padding: 12px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.nav a {
+  margin-right: 12px;
+  color: #333;
+  text-decoration: none;
+}
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(20, 20, 30, 0.04);
+  margin-bottom: 16px;
+}
+
+.h1 {
+  font-size: 20px;
+  margin: 0 0 12px 0;
+}
+
+.form-row {
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background: #1976d2;
+  color: #fff;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.actions button {
+  margin-right: 6px;
+  background: #1976d2;
+}
+
+.btn-danger {
+  background: #d32f2f;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.small-muted {
+  color: #888;
+  font-size: 0.9rem;
+}
